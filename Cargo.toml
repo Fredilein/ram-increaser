@@ -1,0 +1,11 @@
+[package]
+name = "ram-increaser"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sysinfo = "0.32"
+reqwest = { version = "0.11", features = ["blocking", "json"] }
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
